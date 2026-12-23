@@ -1,0 +1,9 @@
+# Dataset files (too large for Git)
+*.csv
+*.xlsx
+
+# Python cache files
+__pycache__/
+*.pyc
+.venv/
+venv/
