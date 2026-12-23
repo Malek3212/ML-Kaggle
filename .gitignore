@@ -1,5 +1,4 @@
-# Dataset files (too large for Git)
-*.csv
+# Excel files (optional / large)
 *.xlsx
 
 # Python cache files
